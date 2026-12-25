@@ -1,0 +1,258 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8f5db43d-04a1-48b5-ada3-32424ad4e503")
+	(paper "A4")
+	(lib_symbols)
+	(text_box "ESP 32 MCU "
+		(exclude_from_sim no)
+		(at 127 82.55 0)
+		(size 25.4 19.05)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "0b8343bd-776e-497a-83d8-e47b6c99cf6b")
+	)
+	(text_box "Boot Button\n"
+		(exclude_from_sim no)
+		(at 72.39 97.79 0)
+		(size 19.05 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "2fae76bd-2da0-452d-865b-99613310dfdc")
+	)
+	(text_box "Reset Button\n"
+		(exclude_from_sim no)
+		(at 72.39 118.11 0)
+		(size 19.05 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3b95a604-8047-4042-a660-945dead9bb48")
+	)
+	(text_box "Crystal\n"
+		(exclude_from_sim no)
+		(at 132.08 115.57 0)
+		(size 19.05 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ac31f1e1-becf-4795-a166-66e9335b0b92")
+	)
+	(text_box "USB-C"
+		(exclude_from_sim no)
+		(at 92.71 50.8 0)
+		(size 21.59 16.51)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b15514c6-eb02-4615-ac4d-79d226933eb6")
+	)
+	(text_box "LDO"
+		(exclude_from_sim no)
+		(at 134.62 49.53 0)
+		(size 21.59 16.51)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "da94c35a-694b-40ca-8954-73582ec7eeb5")
+	)
+	(text_box "Pin Headers\n"
+		(exclude_from_sim no)
+		(at 168.91 88.9 0)
+		(size 19.05 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "e9ce8985-bebd-45ae-9400-22f8dde0b39c")
+	)
+	(polyline
+		(pts
+			(xy 116.84 124.46) (xy 116.84 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0629cb12-1e6b-4432-b61d-93b5a4cc7561")
+	)
+	(polyline
+		(pts
+			(xy 91.44 100.33) (xy 116.84 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3e348b-2b72-423e-8778-298c2694c93f")
+	)
+	(polyline
+		(pts
+			(xy 114.3 58.42) (xy 134.62 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fbe3556-00e1-436d-ab43-09de02b77c36")
+	)
+	(polyline
+		(pts
+			(xy 116.84 104.14) (xy 128.27 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57b1a65f-f8ff-4811-a1c2-f0da7cf18dad")
+	)
+	(polyline
+		(pts
+			(xy 142.24 66.04) (xy 142.24 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73a95c31-c2c8-4437-902c-eff4081e5e6a")
+	)
+	(polyline
+		(pts
+			(xy 116.84 100.33) (xy 116.84 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dae8031-4e81-4c75-9b66-b2f861615de1")
+	)
+	(polyline
+		(pts
+			(xy 91.44 124.46) (xy 116.84 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "892fd58a-7275-4c21-8f86-95f61bd3d14f")
+	)
+	(polyline
+		(pts
+			(xy 116.84 93.98) (xy 127 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96fc25db-7ab9-4a6d-9e96-dbb6657a7b42")
+	)
+	(polyline
+		(pts
+			(xy 147.32 101.6) (xy 147.32 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99daa675-bbd5-41fb-aaea-85a2e6aa7e23")
+	)
+	(polyline
+		(pts
+			(xy 128.27 101.6) (xy 128.27 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb1dec2e-a1ac-4c8d-a5e2-397a491cc993")
+	)
+	(polyline
+		(pts
+			(xy 152.4 95.25) (xy 168.91 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb0dd33e-e222-4699-840d-d5af2649fe3a")
+	)
+)
